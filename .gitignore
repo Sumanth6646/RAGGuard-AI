@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+.vscode/
+.pytest_cache/
+.coverage
+models/
+*.pt
+*.bin
+*.safetensors
