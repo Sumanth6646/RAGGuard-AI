@@ -3,3 +3,4 @@ pymupdf
 pytest
 sentence-transformers
 numpy
+faiss-cpu
